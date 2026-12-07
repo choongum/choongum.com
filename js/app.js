@@ -2,6 +2,7 @@
 
 const ALBUMS = [
   // title, year, Bandcamp slug, Bandcamp album id (for the embedded player)
+  ['Export Quality', 2026, 'export-quality', 2707617427],
   ['Graffio', 2023, 'graffio', 229738914],
   ['So Far So Good', 2023, 'so-far-so-good', 3283736266],
   ['Biomorphism', 2021, 'biomorphism', 454398523],
